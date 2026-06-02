@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+    
+}
+.top-bar{
+    height:20px;
+    background-color: orangered;
+    color: white;
+    display: flex;
+    align-items: flex-end;
+    font-size: 0.45rem;
+    justify-content: end;
+    padding: 55px , 55px;
+}
+.nav-bar1{
+    height:80px;
+    background-color: orangered;
+    color: white;
+    display: flex;
+    align-items: center;
+    
+
+}
+.nav-bar .text{
+    color: white;
+    font-family:Arial, Helvetica, sans-serif ;
+    display: flex;
+    align-items: space-evenly;
+    justify-content: space-evenly;
+    font-size: 0.45rem;
+
+}
+
+.nav-logo{
+    
+    height: 50px;
+    width:100px;
+   
+}
+.logo{
+    background-image: url("darazlogo.png");
+     background-size: cover;
+    height: 30px;
+    
+    
+}
+.search-icon i{
+ background-color: #ffe1d2;
+ height: 48px;
+ width: 48px;
+ display: flex;
+ align-items: center;
+justify-content: center;
+}
+.Search-input{
+    height: 45px;
+    width:600px;
+}
+.hero{
+    width: 1050px;
+    height: 400px;
+    background-image: url('daraz1.avif');
+    background-size: cover;
+}
+.hero2{
+width:1050px;
+    height: 200px;
+    background-image: url('daraz2.webp');
+    background-size: cover;
+}
+.product{
+    height: 500px;
+   width: 1000px;
+    border: 2px solid black;
+}
+.product1{
+    height: 1000px;
+   width: 1000px;
+    border: 2px solid black;
+}
+.footer button{
+ height:  50px; 
+  width: 70px;
+  background-color: azure;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  box-align: center;
+   }
+.footer1{
+    height: 316px;
+    width: 1200px;
+    background-color: aliceblue;
+    font-size: 1rem;
+}
+.footer1 text{
+    padding :18px;
+    background-color: aliceblue;
+    font-size: 1rem;
+}
+.footer2{
+    width:1000px;
+    height:1200px;
+    background-color: grey;
+}
+.footer3{
+    width:1000px;
+    height:200px;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: end;
+
+}
